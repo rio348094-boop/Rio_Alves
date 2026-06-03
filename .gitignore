@@ -1,0 +1,25 @@
+# CodeIgniter
+codeigniter/system/
+codeigniter/user_guide/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+/logs/
+
+# Cache
+/cache/
